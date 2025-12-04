@@ -1,0 +1,32 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+env/
+.env
+.python-version
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Logs and caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# IDE / tooling
+.DS_Store
+.idea/
+.vscode/
+
+# Data artifacts
+data/
+*.h5
+*.nc
